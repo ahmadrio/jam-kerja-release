@@ -41,7 +41,7 @@ Repo ini hanya berisi file rilis. Unduh versi terbaru di halaman [Releases](../.
 
 ## Cara memasang
 
-1. Unduh `JamKerja-1.1.0.zip` dari [Releases](../../releases).
+1. Unduh `JamKerja-1.1.1.zip` dari [Releases](../../releases).
 2. Buka zip-nya, lalu pindahkan **Jam Kerja.app** ke folder **Applications**.
 3. Buka Jam Kerja. Ikon cincin akan muncul di menu bar.
 
@@ -66,7 +66,7 @@ Langkah ini hanya perlu dilakukan sekali.
 Setiap rilis menyertakan file `.sha256`. Cocokkan dengan:
 
 ```
-shasum -a 256 JamKerja-1.1.0.zip
+shasum -a 256 JamKerja-1.1.1.zip
 ```
 
 ## Izin yang diminta
@@ -84,7 +84,7 @@ Izin browser bisa diatur di **Pengaturan → Izin membaca website** di dalam Jam
 - Buka **Pengaturan → Pembaruan**. Nyalakan **Periksa pembaruan otomatis** untuk cek sekali sehari, atau klik **Periksa sekarang**. Sakelar ini mati sampai Anda menyalakannya.
 - Kalau ada versi baru, muncul notifikasi dan tombol **Perbarui** di panel menu bar. Tidak ada yang dipasang tanpa klik Anda.
 - Sebelum memasang, Jam Kerja memeriksa checksum SHA-256 dan memastikan tanda tangan aplikasi baru sama dengan yang terpasang. Kalau tidak cocok, pembaruan dibatalkan.
-- Pengguna versi 1.0.0 perlu mengunduh 1.1.0 secara manual sekali. Pembaruan berikutnya bisa lewat tombol **Perbarui**.
+- Pengguna versi 1.0.0 perlu mengunduh versi terbaru secara manual sekali. Pembaruan berikutnya bisa lewat tombol **Perbarui**.
 
 ## Privasi
 
