@@ -100,3 +100,7 @@ Izin browser bisa diatur di **Pengaturan → Izin membaca website** di dalam Jam
 1. Keluar dari Jam Kerja lewat panel menu bar → **…** → **Keluar dari Jam Kerja**.
 2. Hapus **Jam Kerja.app** dari folder Applications.
 3. Kalau catatannya juga mau dihapus, hapus folder `~/Library/Application Support/Jam Kerja`.
+
+## Lisensi
+
+Jam Kerja dirilis dengan [lisensi MIT](LICENSE): boleh dipakai, disalin, dan disebarkan ulang, termasuk untuk keperluan komersial, asalkan pemberitahuan hak cipta dan lisensinya ikut disertakan. Aplikasi diberikan apa adanya, tanpa jaminan.
