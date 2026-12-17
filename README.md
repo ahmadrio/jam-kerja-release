@@ -1,8 +1,12 @@
 # Jam Kerja
 
+![Jam Kerja: catat jam kerja Anda langsung dari menu bar macOS](gambar/social-preview.png)
+
 Aplikasi menu bar macOS untuk mencatat berapa lama Anda memakai aplikasi dan website, lalu menjumlahkannya menjadi jam kerja harian. Semua catatan disimpan di laptop Anda sendiri. Aplikasi ini tidak memakai koneksi internet.
 
 Repo ini hanya berisi file rilis. Unduh versi terbaru di halaman [Releases](../../releases).
+
+## Tampilan
 
 ![Laporan harian](gambar/1-hari.png)
 
