@@ -2,7 +2,7 @@
 
 ![Jam Kerja: catat jam kerja Anda langsung dari menu bar macOS](gambar/social-preview.png)
 
-Aplikasi menu bar macOS untuk mencatat berapa lama Anda memakai aplikasi dan website, lalu menjumlahkannya menjadi jam kerja harian. Semua catatan disimpan di laptop Anda sendiri. Aplikasi ini tidak memakai koneksi internet.
+Aplikasi menu bar macOS untuk mencatat berapa lama Anda memakai aplikasi dan website, lalu menjumlahkannya menjadi jam kerja harian. Semua catatan disimpan di laptop Anda sendiri. Aplikasi ini tidak memakai koneksi internet, kecuali untuk cek pembaruan kalau Anda menyalakannya.
 
 Repo ini hanya berisi file rilis. Unduh versi terbaru di halaman [Releases](../../releases).
 
@@ -20,6 +20,7 @@ Repo ini hanya berisi file rilis. Unduh versi terbaru di halaman [Releases](../.
 - **Panel menu bar** versi lengkap atau kompak.
 - **Notifikasi** sekali sehari saat target jam kerja tercapai.
 - **Ekspor CSV**.
+- **Pembaruan dengan satu klik** (sejak 1.1.0, opsional): cek versi baru ke GitHub, lalu pasang lewat tombol **Perbarui**.
 - Tampilan terang dan gelap, bisa dipakai penuh dengan keyboard, dan animasi mati otomatis kalau *Kurangi gerakan* dinyalakan.
 
 | Panel menu bar | Panel kompak | Laporan minggu (gelap) |
@@ -40,7 +41,7 @@ Repo ini hanya berisi file rilis. Unduh versi terbaru di halaman [Releases](../.
 
 ## Cara memasang
 
-1. Unduh `JamKerja-1.0.0.zip` dari [Releases](../../releases).
+1. Unduh `JamKerja-1.1.0.zip` dari [Releases](../../releases).
 2. Buka zip-nya, lalu pindahkan **Jam Kerja.app** ke folder **Applications**.
 3. Buka Jam Kerja. Ikon cincin akan muncul di menu bar.
 
@@ -65,7 +66,7 @@ Langkah ini hanya perlu dilakukan sekali.
 Setiap rilis menyertakan file `.sha256`. Cocokkan dengan:
 
 ```
-shasum -a 256 JamKerja-1.0.0.zip
+shasum -a 256 JamKerja-1.1.0.zip
 ```
 
 ## Izin yang diminta
@@ -78,10 +79,17 @@ shasum -a 256 JamKerja-1.0.0.zip
 
 Izin browser bisa diatur di **Pengaturan → Izin membaca website** di dalam Jam Kerja.
 
+## Pembaruan
+
+- Buka **Pengaturan → Pembaruan**. Nyalakan **Periksa pembaruan otomatis** untuk cek sekali sehari, atau klik **Periksa sekarang**. Sakelar ini mati sampai Anda menyalakannya.
+- Kalau ada versi baru, muncul notifikasi dan tombol **Perbarui** di panel menu bar. Tidak ada yang dipasang tanpa klik Anda.
+- Sebelum memasang, Jam Kerja memeriksa checksum SHA-256 dan memastikan tanda tangan aplikasi baru sama dengan yang terpasang. Kalau tidak cocok, pembaruan dibatalkan.
+- Pengguna versi 1.0.0 perlu mengunduh 1.1.0 secara manual sekali. Pembaruan berikutnya bisa lewat tombol **Perbarui**.
+
 ## Privasi
 
 - Catatan disimpan di `~/Library/Application Support/Jam Kerja/catatan.sqlite`, hanya di laptop Anda.
-- Tidak ada koneksi internet, akun, atau pelacakan.
+- Tidak ada akun atau pelacakan. Satu-satunya koneksi internet adalah cek pembaruan ke GitHub, dan hanya kalau Anda menyalakannya. Yang diambil hanya info rilis terbaru; catatan Anda tidak pernah dikirim.
 - Ketikan tidak dicatat, dan layar tidak pernah difoto atau direkam.
 - Aplikasi dan website yang Anda kecualikan tidak tertulis ke catatan, termasuk namanya.
 
